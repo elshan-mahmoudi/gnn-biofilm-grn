@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw and generated data
+data/*.xlsx
+data/expression.tsv
+data/genes.txt
+data/gnn/
+out_skeleton/
+out_pairs/
+
+# Model checkpoints
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
