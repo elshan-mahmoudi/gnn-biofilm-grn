@@ -27,7 +27,13 @@ Baseline comparison on the best run (`figures/roc_curve.png`):
 | Model | ROC-AUC |
 |---|---|
 | GATv2 (this work) | 0.743 |
-| Correlation baseline | ~0.50 |
+| Random baseline | 0.543 |
+| Correlation baseline | 0.500 |
+
+![ROC curve](figures/roc_curve.png)
+
+The correlation baseline scores each pair by the absolute Pearson correlation of its endpoints
+and falls exactly on the chance diagonal, so its curve is hidden beneath the dashed line.
 
 The standard deviations are large because the gold-standard set is small (38 positive pairs),
 so these numbers should be read as a proof of concept rather than a stable benchmark.
@@ -56,7 +62,7 @@ Two small files are included:
 ## Installation
 
 ```bash
-git clone https://github.com/<username>/gnn-biofilm-grn.git
+git clone https://github.com/elshan-mahmoudi/gnn-biofilm-grn.git
 cd gnn-biofilm-grn
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
